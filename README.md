@@ -1,348 +1,466 @@
 <div align="center">
 
-# $\Huge\color{#1D4ED8}\textsf{Handy Christ TSOKA PEME}$
+# $\Huge\color{#0F9D8A}\textsf{Handy Christ TSOKA PEME}$
 
 ### Data, intelligence artificielle et ingénierie logicielle
 
 Je construis des applications de data et d'IA, de la donnée brute au déploiement.
 
-</div>
+<br/>
 
-<div align="center">
+[**handytsoka89@gmail.com**](mailto:handytsoka89@gmail.com)
 
-<a href="mailto:handytsoka89@gmail.com"><img src="https://img.shields.io/static/v1?label=&message=handytsoka89%40gmail.com&color=C2410C&style=for-the-badge&logo=gmail&logoColor=white" alt="handytsoka89@gmail.com"/></a> <a href="https://www.linkedin.com/in/handy-christ-peme-tsoka-797329272"><img src="https://img.shields.io/static/v1?label=&message=LinkedIn&color=1D4ED8&style=for-the-badge" alt="LinkedIn"/></a><br/>
-<a href="https://handytsoka.vercel.app/"><img src="https://img.shields.io/static/v1?label=&message=handytsoka.vercel.app&color=0F766E&style=for-the-badge&logo=vercel&logoColor=white" alt="handytsoka.vercel.app"/></a> <a href="https://github.com/MonsterH-H?tab=repositories"><img src="https://img.shields.io/static/v1?label=&message=MonsterH-H&color=334155&style=for-the-badge&logo=github&logoColor=white" alt="MonsterH-H"/></a>
+[LinkedIn](https://www.linkedin.com/in/handy-christ-peme-tsoka-797329272) &nbsp; · &nbsp; [Portfolio](https://handytsoka.vercel.app/) &nbsp; · &nbsp; [GitHub](https://github.com/MonsterH-H?tab=repositories)
 
-Casablanca, Maroc
+<sub>Casablanca, Maroc</sub>
 
 </div>
 
 ---
 
+Je pars d'un besoin métier et je construis la réponse de bout en bout : préparer les données, entraîner ou intégrer les modèles, exposer une API, concevoir l'interface, tester puis déployer. Quand un impact n'a pas été mesuré, je ne l'annonce pas.
+
 <div align="center">
 
-<a href="#etudes"><img src="https://img.shields.io/static/v1?label=&message=%C3%89tudes%20de%20cas&color=0F766E&style=for-the-badge" alt="Études de cas"/></a> <a href="#savoir-faire"><img src="https://img.shields.io/static/v1?label=&message=Savoir-faire&color=1D4ED8&style=for-the-badge" alt="Savoir-faire"/></a> <a href="#data"><img src="https://img.shields.io/static/v1?label=&message=Projets&color=6D28D9&style=for-the-badge" alt="Projets"/></a>
+[Savoir-faire](#savoir-faire) &nbsp; · &nbsp; [Études de cas](#etudes) &nbsp; · &nbsp; [Data et LLM](#data) &nbsp; · &nbsp; [Produits](#produits) &nbsp; · &nbsp; [Backend](#backend)
 
 </div>
 
 <a id="savoir-faire"></a>
-<br/>
 
-## $\Large\color{#1D4ED8}\textsf{Savoir-faire}$
+## $\color{#0F9D8A}\textsf{Savoir-faire}$
 
 **IA générative et RAG**<br/>
-Réponses sourcées, agents à outils, LLM ancrés dans la donnée.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=RAG&color=0F766E&style=flat-square" alt="RAG"/> <img src="https://img.shields.io/static/v1?label=&message=Agents&color=0F766E&style=flat-square" alt="Agents"/> <img src="https://img.shields.io/static/v1?label=&message=Prompt%20engineering&color=0F766E&style=flat-square" alt="Prompt engineering"/> <img src="https://img.shields.io/static/v1?label=&message=Azure%20OpenAI&color=0F766E&style=flat-square" alt="Azure OpenAI"/> <img src="https://img.shields.io/static/v1?label=&message=API%20Claude&color=0F766E&style=flat-square" alt="API Claude"/> <img src="https://img.shields.io/static/v1?label=&message=NVIDIA%20NIM&color=0F766E&style=flat-square" alt="NVIDIA NIM"/> <img src="https://img.shields.io/static/v1?label=&message=pgvector&color=0F766E&style=flat-square" alt="pgvector"/> <img src="https://img.shields.io/static/v1?label=&message=n8n&color=0F766E&style=flat-square" alt="n8n"/></p>
+Réponses appuyées sur des documents et citées, agents à outils, modèles de langage ancrés dans les calculs, génération multimodale et prompt engineering.<br/>
+Azure OpenAI · API Claude · NVIDIA NIM · Google Document AI · pgvector · n8n
 
 **Data et machine learning**<br/>
-Indicateurs traçables, prévision, anomalies, explicabilité.
+Préparation des données, indicateurs traçables, prévision, classification, détection d'anomalies et explicabilité.<br/>
+Python · pandas · scikit-learn · TensorFlow · OpenCV · SHAP · ONNX · Power BI · DAX · Power Query
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Python&color=1D4ED8&style=flat-square" alt="Python"/> <img src="https://img.shields.io/static/v1?label=&message=pandas&color=1D4ED8&style=flat-square" alt="pandas"/> <img src="https://img.shields.io/static/v1?label=&message=scikit-learn&color=1D4ED8&style=flat-square" alt="scikit-learn"/> <img src="https://img.shields.io/static/v1?label=&message=TensorFlow&color=1D4ED8&style=flat-square" alt="TensorFlow"/> <img src="https://img.shields.io/static/v1?label=&message=OpenCV&color=1D4ED8&style=flat-square" alt="OpenCV"/> <img src="https://img.shields.io/static/v1?label=&message=SHAP&color=1D4ED8&style=flat-square" alt="SHAP"/> <img src="https://img.shields.io/static/v1?label=&message=ONNX&color=1D4ED8&style=flat-square" alt="ONNX"/> <img src="https://img.shields.io/static/v1?label=&message=Power%20BI&color=1D4ED8&style=flat-square" alt="Power BI"/> <img src="https://img.shields.io/static/v1?label=&message=DAX&color=1D4ED8&style=flat-square" alt="DAX"/></p>
-
-**Développement**<br/>
-Web, mobile et backend, du modèle de données à l'interface.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=6D28D9&style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/static/v1?label=&message=Next.js&color=6D28D9&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=React&color=6D28D9&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=Angular&color=6D28D9&style=flat-square" alt="Angular"/> <img src="https://img.shields.io/static/v1?label=&message=Flutter&color=6D28D9&style=flat-square" alt="Flutter"/> <img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=6D28D9&style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/static/v1?label=&message=Django&color=6D28D9&style=flat-square" alt="Django"/> <img src="https://img.shields.io/static/v1?label=&message=Spring%20Boot&color=6D28D9&style=flat-square" alt="Spring Boot"/> <img src="https://img.shields.io/static/v1?label=&message=Kafka&color=6D28D9&style=flat-square" alt="Kafka"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/></p>
+**Développement web, mobile et backend**<br/>
+Applications complètes avec gestion des rôles, temps réel, paiements et interfaces multilingues.<br/>
+TypeScript · Next.js · React · Angular · Flutter · FastAPI · Django · Spring Boot · Kafka · PostgreSQL · Prisma · Supabase · Redis
 
 **DevOps et qualité**<br/>
-Intégration continue, conteneurs, déploiement et tests de bout en bout.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=CI%2FCD&color=C2410C&style=flat-square" alt="CI/CD"/> <img src="https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=C2410C&style=flat-square" alt="GitHub Actions"/> <img src="https://img.shields.io/static/v1?label=&message=Docker&color=C2410C&style=flat-square" alt="Docker"/> <img src="https://img.shields.io/static/v1?label=&message=Docker%20Compose&color=C2410C&style=flat-square" alt="Docker Compose"/> <img src="https://img.shields.io/static/v1?label=&message=Nginx&color=C2410C&style=flat-square" alt="Nginx"/> <img src="https://img.shields.io/static/v1?label=&message=Pytest&color=C2410C&style=flat-square" alt="Pytest"/> <img src="https://img.shields.io/static/v1?label=&message=Playwright&color=C2410C&style=flat-square" alt="Playwright"/></p>
+Intégration continue, conteneurisation, déploiement, contrôles de santé, plan de reprise d'activité et tests jusqu'au parcours complet.<br/>
+GitHub Actions · Docker · Docker Compose · Nginx · Pytest · Playwright
 
 **Sécurité**<br/>
-Authentification, contrôle des accès et protection des données.
+Authentification, contrôle des accès et protection des données, avec prise en compte du RGPD.<br/>
+JWT · OAuth avec PKCE · 2FA TOTP · RLS · HMAC · AES-256-GCM · Argon2id
 
-<p><img src="https://img.shields.io/static/v1?label=&message=JWT&color=334155&style=flat-square" alt="JWT"/> <img src="https://img.shields.io/static/v1?label=&message=OAuth%20PKCE&color=334155&style=flat-square" alt="OAuth PKCE"/> <img src="https://img.shields.io/static/v1?label=&message=2FA%20TOTP&color=334155&style=flat-square" alt="2FA TOTP"/> <img src="https://img.shields.io/static/v1?label=&message=RLS&color=334155&style=flat-square" alt="RLS"/> <img src="https://img.shields.io/static/v1?label=&message=HMAC&color=334155&style=flat-square" alt="HMAC"/> <img src="https://img.shields.io/static/v1?label=&message=AES-256-GCM&color=334155&style=flat-square" alt="AES-256-GCM"/> <img src="https://img.shields.io/static/v1?label=&message=RGPD&color=334155&style=flat-square" alt="RGPD"/></p>
+---
 
 <a id="etudes"></a>
+
+## $\color{#0F9D8A}\textsf{Études de cas}$
+
+<a id="hesyd-one"></a>
+
+### HESYD-ONE
+
+*Archivage documentaire vérifié et agent qui cite ses sources*
+
+**Le besoin.** Les documents arrivent par plusieurs canaux. Sans historique ni sources, il est difficile de les retrouver ou de prouver qu'une pièce a été archivée sans altération.
+
+**La réponse.** Une plateforme multi-organisations qui reçoit les fichiers par WhatsApp, web et Drive, puis les classe. L'agent répond à partir des fichiers indexés, cite les pièces utilisées et peut produire un livrable.
+
+**Décision clé.** L'archivage est conditionné à la vérification de l'empreinte : recevoir un fichier ne suffit pas à le déclarer archivé.
+
+> **Résultats.** 63 routes API, 14 outils accessibles à l'agent, un test d'isolation entre organisations et des objectifs de reprise après incident (service sous 8 h, perte de données limitée à 24 h).
+
+<sub><b>Technologies</b> &nbsp; Next.js · React · PostgreSQL · Prisma · pgvector · Google Document AI · WhatsApp Cloud API · n8n · Docker</sub>
+
+[Voir le code](https://github.com/MonsterH-H/HESYD-ONE)
+
 <br/>
 
-## $\Large\color{#0F766E}\textsf{Études de cas}$
+<a id="aidip"></a>
 
-### $\color{#0F766E}\textsf{HESYD-ONE}$
+### AIDIP
 
-**Des archives vérifiées et un agent qui cite ses sources**
+*Interroger Microsoft Fabric en langage courant, avec des réponses confrontées aux chiffres*
 
-**Problème.** Des documents dispersés, difficiles à retrouver et à authentifier.<br/>
-**Solution.** Réception par WhatsApp, web et Drive, classement, puis réponses tirées des fichiers indexés.<br/>
-**Décision clé.** Aucun document n'est déclaré archivé sans vérification de son empreinte.
+**Le besoin.** Les équipes métier veulent des réponses sans écrire de DAX, et une interprétation générée par un LLM ne doit pas dépasser ce que les données permettent d'affirmer.
 
-> **63** routes API, **14** outils pour l'agent, isolation entre organisations testée.
+**La réponse.** La question devient une ou plusieurs requêtes DAX, exécutées sur le modèle sémantique. Les droits d'accès aux données sont appliqués par RLS.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=0F766E&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=0F766E&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=Prisma&color=0F766E&style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/static/v1?label=&message=pgvector&color=0F766E&style=flat-square" alt="pgvector"/> <img src="https://img.shields.io/static/v1?label=&message=Google%20Document%20AI&color=0F766E&style=flat-square" alt="Google Document AI"/> <img src="https://img.shields.io/static/v1?label=&message=n8n&color=0F766E&style=flat-square" alt="n8n"/> <img src="https://img.shields.io/static/v1?label=&message=Docker&color=0F766E&style=flat-square" alt="Docker"/></p>
+**Décision clé.** Les calculs sont exécutés par le modèle sémantique, pas devinés par le LLM. Son interprétation est ensuite comparée aux résultats.
 
-[**Voir le code**](https://github.com/MonsterH-H/HESYD-ONE)
+> **Résultats.** Version publique (v3) : 23 pages, 64 composants, 14 entités protégées et un pipeline DAX en sept étapes. Version privée (v4) : espace d'administration de sept pages et exports PDF, PowerPoint éditable et CSV.
 
----
+<sub><b>Technologies</b> &nbsp; React · Microsoft Fabric · DAX · Azure OpenAI · NextAuth · Microsoft Entra ID · pdf-lib</sub>
 
-### $\color{#0F766E}\textsf{AIDIP}$
+[Voir la version publique](https://github.com/MonsterH-H/aidip-generator)
 
-**Interroger Microsoft Fabric en langage courant**
+<br/>
 
-**Problème.** Les équipes métier ont des questions mais n'écrivent pas de DAX.<br/>
-**Solution.** La question devient une requête DAX exécutée sur le modèle, avec droits d'accès par RLS.<br/>
-**Décision clé.** Le moteur calcule ; l'interprétation du LLM est confrontée aux résultats.
+<a id="edia"></a>
 
-> Pipeline en **7** étapes et **14** entités protégées (v3). La v4 privée ajoute Entra ID et les exports PDF, PowerPoint et CSV.
+### EDIA
 
-<p><img src="https://img.shields.io/static/v1?label=&message=React&color=0F766E&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=Microsoft%20Fabric&color=0F766E&style=flat-square" alt="Microsoft Fabric"/> <img src="https://img.shields.io/static/v1?label=&message=DAX&color=0F766E&style=flat-square" alt="DAX"/> <img src="https://img.shields.io/static/v1?label=&message=Azure%20OpenAI&color=0F766E&style=flat-square" alt="Azure OpenAI"/></p>
+*Aide à la décision où chaque chiffre peut être retracé*
 
-[**Voir la version publique**](https://github.com/MonsterH-H/aidip-generator)
+**Le besoin.** Une direction ne peut pas vérifier une décision fondée sur une réponse d'IA sans calcul traçable.
 
----
+**La réponse.** Un backend qui ingère les données, calcule les indicateurs, entraîne des modèles de prévision, d'anomalie et de segmentation, propose des scénarios, puis explique les résultats.
 
-### $\color{#1D4ED8}\textsf{EDIA}$
+**Décision clé.** Séparer le calcul de l'explication : les indicateurs restent déterministes et une graine fixe permet de reproduire les expériences.
 
-**Une aide à la décision dont chaque chiffre est traçable**
+> **Résultats.** Plus de 1,6 million de lignes dans deux jeux réels, 7 modèles réutilisables, 64 chemins et 72 opérations d'API, 196 tests réussis et des expériences reproductibles.
 
-**Problème.** Une réponse d'IA sans calcul visible ne permet pas de justifier une décision.<br/>
-**Solution.** Indicateurs, prévisions, détection d'anomalies, segmentation et scénarios.<br/>
-**Décision clé.** Les indicateurs sont calculés par des règles déterministes avant toute explication.
-
-> **1,6 M+** lignes réelles, **7** modèles réutilisables, **196** tests réussis.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=Python&color=1D4ED8&style=flat-square" alt="Python"/> <img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=1D4ED8&style=flat-square" alt="FastAPI"/> <img src="https://img.shields.io/static/v1?label=&message=pandas&color=1D4ED8&style=flat-square" alt="pandas"/> <img src="https://img.shields.io/static/v1?label=&message=scikit-learn&color=1D4ED8&style=flat-square" alt="scikit-learn"/> <img src="https://img.shields.io/static/v1?label=&message=Pytest&color=1D4ED8&style=flat-square" alt="Pytest"/> <img src="https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=1D4ED8&style=flat-square" alt="GitHub Actions"/></p>
+<sub><b>Technologies</b> &nbsp; Python · FastAPI · pandas · scikit-learn · Pytest · GitHub Actions · Resend · UploadThing</sub>
 
 *Code privé, démonstration sur demande*
 
----
+<br/>
 
-### $\color{#6D28D9}\textsf{Valify}$
+<a id="valify"></a>
 
-**La réservation avec engagement du client**
+### Valify
 
-**Problème.** Un créneau non honoré est du temps perdu pour le prestataire.<br/>
-**Solution.** Réservation sans compte, acompte ou empreinte bancaire, annulations et litiges.<br/>
-**Décision clé.** La base de données elle-même interdit les doubles réservations.
+*Réservation engageante : acompte, conditions acceptées et aucun doublon*
 
-> **9** parcours critiques testés de bout en bout. Paiements réels à valider avant lancement.
+**Le besoin.** Un créneau non honoré est du temps perdu, et un agenda classique ne recueille ni engagement ni preuve des conditions.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=6D28D9&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=6D28D9&style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=Polar&color=6D28D9&style=flat-square" alt="Polar"/> <img src="https://img.shields.io/static/v1?label=&message=Playwright&color=6D28D9&style=flat-square" alt="Playwright"/></p>
+**La réponse.** Une réservation sans compte client, avec acompte ou empreinte bancaire, règles d'annulation, remboursements et litiges.
 
-*Code privé, démonstration sur demande*
+**Décision clé.** Empêcher la double réservation dans la base elle-même, et pas seulement dans l'interface.
 
----
+> **Résultats.** Neuf parcours critiques testés de bout en bout. Le lancement avec de vrais paiements reste à valider.
 
-### $\color{#6D28D9}\textsf{OmniAd AI}$
-
-**Une campagne en trois langues à partir d'un brief**
-
-**Problème.** Texte, image, vidéo et voix sont produits séparément, puis adaptés langue par langue.<br/>
-**Solution.** Quatre studios en français, anglais et arabe, avec écriture de droite à gauche.<br/>
-**Décision clé.** L'échec est prévu : les crédits sont restitués si une génération n'aboutit pas.
-
-> **5** modèles NVIDIA NIM intégrés et parité des traductions vérifiée.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=6D28D9&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=Prisma&color=6D28D9&style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/static/v1?label=&message=NVIDIA%20NIM&color=6D28D9&style=flat-square" alt="NVIDIA NIM"/> <img src="https://img.shields.io/static/v1?label=&message=ffmpeg&color=6D28D9&style=flat-square" alt="ffmpeg"/> <img src="https://img.shields.io/static/v1?label=&message=Redis&color=6D28D9&style=flat-square" alt="Redis"/></p>
+<sub><b>Technologies</b> &nbsp; Next.js · TypeScript · PostgreSQL · Prisma · Polar · Resend · Playwright</sub>
 
 *Code privé, démonstration sur demande*
 
----
+<br/>
+
+<a id="omniad-ai"></a>
+
+### OmniAd AI
+
+*Publicités en français, anglais et arabe : texte, image, vidéo et voix off*
+
+**Le besoin.** Une petite équipe produit souvent chaque format séparément puis l'adapte à chaque langue, l'arabe ajoutant l'écriture de droite à gauche.
+
+**La réponse.** Quatre studios et un assistant dans un même produit. Les demandes sont modérées avant génération.
+
+**Décision clé.** Traiter l'échec comme un cas normal : le débit des crédits reste cohérent et le remboursement est prévu.
+
+> **Résultats.** Cinq modèles NVIDIA NIM intégrés, interface en trois langues avec parité des traductions vérifiée et suivi de chaque génération jusqu'au résultat.
+
+<sub><b>Technologies</b> &nbsp; Next.js · React · PostgreSQL · Prisma · NVIDIA NIM · ffmpeg · Redis · UploadThing · Polar</sub>
+
+*Code privé, démonstration sur demande*
+
+<br/>
 
 <a id="data"></a>
+
+## $\color{#0F9D8A}\textsf{Data, machine learning et LLM}$
+
+<a id="smart-startup-aquatech"></a>
+
+### Smart Startup AquaTech
+
+*Trois modèles pour l'aquaculture : qualité de l'eau, prix du poisson, profils de bassins*
+
+**Le besoin.** Projet académique autour d'une startup fictive, AquaSentinel, traitant trois questions distinctes.
+
+**La réponse.** Audit des données, puis classification par Random Forest, régression linéaire, clustering K-Means et inférence par API.
+
+> **Résultats.** Classification : 98,72 % d'accuracy et 98,73 % de F1 macro sur 4 300 observations synthétiques. Prix : MAE de 42,12 TL et R² de 70,07 % sur 2 281 observations. Clustering : silhouette de 0,404 pour les trois groupes imposés. Les données synthétiques ne prouvent pas une performance sur le terrain.
+
+<sub><b>Technologies</b> &nbsp; Python · scikit-learn · FastAPI</sub>
+
+[Voir le code](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH) &nbsp;&nbsp;&nbsp; [Lire le rapport](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH/blob/main/rapport_final/rapport_final_aquatech.pdf)
+
 <br/>
 
-## $\Large\color{#1D4ED8}\textsf{Data, machine learning et LLM}$
+<a id="petola"></a>
 
-### $\color{#1D4ED8}\textsf{Smart Startup AquaTech}$
+### Petola
 
-**Trois modèles pour l'aquaculture**
+*Prévoir la production d'un puits et montrer ce qui l'influence*
 
-Projet académique : qualité de l'eau, prix du poisson et profils de bassins, avec inférence par API.
+**Le besoin.** Une estimation seule ne dit pas à l'opérateur quels paramètres pèsent ni ce que donneraient d'autres hypothèses.
 
-> **98,72 %** d'accuracy sur données synthétiques (non prouvé sur le terrain), R² de **70,07 %** pour le prix, silhouette de **0,404**.
+**La réponse.** Un modèle à sept paramètres expliqué par SHAP, avec trois scénarios (optimiste, nominal, pessimiste) et des vues d'analyse historique.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=scikit-learn&color=1D4ED8&style=flat-square" alt="scikit-learn"/> <img src="https://img.shields.io/static/v1?label=&message=FastAPI&color=1D4ED8&style=flat-square" alt="FastAPI"/></p>
+> **Résultats.** Jeu de 15 641 observations et tests pytest. Aucun taux de précision n'est annoncé, faute de validation croisée documentée.
 
-[**Voir le code**](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH) &nbsp; [**Rapport**](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH/blob/main/rapport_final/rapport_final_aquatech.pdf)
+<sub><b>Technologies</b> &nbsp; Python · Random Forest · SHAP · Streamlit · Plotly</sub>
 
-### $\color{#1D4ED8}\textsf{Petola}$
+[Voir le code](https://github.com/MonsterH-H/Petola) &nbsp;&nbsp;&nbsp; [Démonstration, connexion requise](https://petoladata.streamlit.app)
 
-**Prévoir la production d'un puits et l'expliquer**
+<br/>
 
-Sept paramètres, une explication SHAP et trois scénarios pour comparer les hypothèses.
+<a id="oncoai-pro"></a>
 
-> **15 641** observations et tests pytest. Aucune précision annoncée sans validation croisée documentée.
+### OncoAI PRO
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Random%20Forest&color=1D4ED8&style=flat-square" alt="Random Forest"/> <img src="https://img.shields.io/static/v1?label=&message=SHAP&color=1D4ED8&style=flat-square" alt="SHAP"/> <img src="https://img.shields.io/static/v1?label=&message=Streamlit&color=1D4ED8&style=flat-square" alt="Streamlit"/> <img src="https://img.shields.io/static/v1?label=&message=Plotly&color=1D4ED8&style=flat-square" alt="Plotly"/></p>
+*Une estimation de risque qui montre ses facteurs*
 
-[**Voir le code**](https://github.com/MonsterH-H/Petola) &nbsp; [**Démo sur connexion**](https://petoladata.streamlit.app)
+**Le besoin.** Une valeur opaque est peu utile pour analyser des paramètres cliniques.
 
-### $\color{#1D4ED8}\textsf{OncoAI PRO}$
+**La réponse.** Une application qui classe 23 variables en trois niveaux de risque, affiche les facteurs analysés et journalise les prédictions.
 
-**Une estimation de risque qui montre ses facteurs**
+> **Résultats.** Application de sept pages et modèle exporté en ONNX. Les classes du jeu public sont très séparables : les scores parfaits ne constituent pas une validation clinique. C'est un prototype, pas un outil de diagnostic.
 
-Classement en trois niveaux à partir de 23 variables, avec historique des prédictions.
+<sub><b>Technologies</b> &nbsp; Python · scikit-learn · Streamlit · SQLAlchemy · ONNX</sub>
 
-> Modèle exporté en ONNX. Prototype non validé cliniquement : les classes du jeu public sont très séparables.
+[Voir le code](https://github.com/MonsterH-H/Cancerdetesction) &nbsp;&nbsp;&nbsp; [Démonstration, connexion requise](https://cancerdetesction.streamlit.app)
 
-<p><img src="https://img.shields.io/static/v1?label=&message=scikit-learn&color=1D4ED8&style=flat-square" alt="scikit-learn"/> <img src="https://img.shields.io/static/v1?label=&message=ONNX&color=1D4ED8&style=flat-square" alt="ONNX"/> <img src="https://img.shields.io/static/v1?label=&message=Streamlit&color=1D4ED8&style=flat-square" alt="Streamlit"/> <img src="https://img.shields.io/static/v1?label=&message=SQLAlchemy&color=1D4ED8&style=flat-square" alt="SQLAlchemy"/></p>
+<br/>
 
-[**Voir le code**](https://github.com/MonsterH-H/Cancerdetesction) &nbsp; [**Démo sur connexion**](https://cancerdetesction.streamlit.app)
+<a id="pilotage-des-ventes-et-des-achats"></a>
 
-### $\color{#1D4ED8}\textsf{Pilotage des ventes et des achats}$
+### Pilotage des ventes et des achats
 
-**Des indicateurs définis une seule fois**
+*Des indicateurs définis une seule fois dans un modèle en étoile*
 
-Consolidation des sources dans un modèle en étoile, puis rapports commerciaux.
+**Le besoin.** Sans définitions communes, chacun recalcule les indicateurs à sa façon.
 
-> **29** mesures DAX sur **2 540** ventes et **2 507** achats.
+**La réponse.** Consolidation des sources, modèle en étoile et rapports par canal, produit, client et région.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Power%20BI&color=1D4ED8&style=flat-square" alt="Power BI"/> <img src="https://img.shields.io/static/v1?label=&message=DAX&color=1D4ED8&style=flat-square" alt="DAX"/> <img src="https://img.shields.io/static/v1?label=&message=Power%20Query&color=1D4ED8&style=flat-square" alt="Power Query"/></p>
+> **Résultats.** 29 mesures DAX, quatre relations actives, 2 540 ventes, 2 507 achats et quatre pages avec 12 visuels.
 
-[**Voir le code**](https://github.com/MonsterH-H/Business-Inteligence)
+<sub><b>Technologies</b> &nbsp; Power BI · DAX · Power Query · Excel</sub>
 
-### $\color{#1D4ED8}\textsf{MVTec Transistor}$
+[Voir le code](https://github.com/MonsterH-H/Business-Inteligence)
 
-**Détecter un défaut sans l'avoir jamais vu**
+<br/>
 
-Reproduction de PatchCore, qui apprend uniquement à partir de pièces normales.
+<a id="mvtec-transistor"></a>
 
-> Cartes de chaleur localisant les anomalies. Prototype de recherche.
+### MVTec Transistor
 
-<p><img src="https://img.shields.io/static/v1?label=&message=TensorFlow&color=1D4ED8&style=flat-square" alt="TensorFlow"/> <img src="https://img.shields.io/static/v1?label=&message=EfficientNet-B0&color=1D4ED8&style=flat-square" alt="EfficientNet-B0"/> <img src="https://img.shields.io/static/v1?label=&message=OpenCV&color=1D4ED8&style=flat-square" alt="OpenCV"/></p>
+*Repérer des défauts à partir de pièces normales uniquement*
 
-[**Voir le code**](https://github.com/MonsterH-H/mvtec-transistor)
+**Le besoin.** Les défauts industriels sont rares et leur catalogue est incomplet.
 
-### $\color{#1D4ED8}\textsf{Prompt Engineering Lab}$
+**La réponse.** Une reproduction de PatchCore qui apprend les motifs normaux et signale les écarts.
 
-**Le coût réel d'une meilleure consigne**
+> **Résultats.** Mémoire d'environ 20 000 patches et cartes de chaleur localisant les zones atypiques. Prototype de recherche.
 
-Comparaison côte à côte d'une demande simple et de six techniques de prompt.
+<sub><b>Technologies</b> &nbsp; TensorFlow · EfficientNet-B0 · OpenCV · scikit-learn</sub>
 
-> Tokens comptés en temps réel ; la qualité reste jugée par l'utilisateur.
+[Voir le code](https://github.com/MonsterH-H/mvtec-transistor)
 
-<p><img src="https://img.shields.io/static/v1?label=&message=React&color=1D4ED8&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=Vite&color=1D4ED8&style=flat-square" alt="Vite"/> <img src="https://img.shields.io/static/v1?label=&message=API%20Claude&color=1D4ED8&style=flat-square" alt="API Claude"/></p>
+<br/>
 
-[**Voir le code**](https://github.com/MonsterH-H/prompt-engineering-lab)
+<a id="prompt-engineering-lab"></a>
+
+### Prompt Engineering Lab
+
+*Mesurer ce que coûte réellement une meilleure consigne*
+
+**Le besoin.** Il est difficile de savoir si une consigne plus précise améliore la réponse ou consomme seulement plus de texte.
+
+**La réponse.** Une comparaison côte à côte entre une demande simple et la même tâche formulée avec une technique choisie.
+
+> **Résultats.** Six techniques, cinq tâches prédéfinies et un comptage des tokens en temps réel. La qualité reste jugée par l'utilisateur.
+
+<sub><b>Technologies</b> &nbsp; React 19 · Vite · API Claude</sub>
+
+[Voir le code](https://github.com/MonsterH-H/prompt-engineering-lab)
+
+<br/>
 
 <a id="produits"></a>
-<br/>
 
-## $\Large\color{#6D28D9}\textsf{Produits web et mobiles}$
+## $\color{#0F9D8A}\textsf{Produits web et mobiles}$
 
-### $\color{#6D28D9}\textsf{Postula}$
+<a id="postula"></a>
 
-**Carrière et prospection, sans les mélanger**
+### Postula
 
-Deux espaces distincts : candidatures d'un côté, prospects et campagnes de l'autre. Les envois exigent le consentement requis.
+*Deux pipelines séparés : sa carrière et sa prospection commerciale*
 
-> **1 825** tests réussis en CI. En développement actif.
+**Le besoin.** Mélanger candidatures et prospection rend difficile de savoir quelle action sert quel objectif.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=6D28D9&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=Prisma&color=6D28D9&style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/static/v1?label=&message=Auth.js&color=6D28D9&style=flat-square" alt="Auth.js"/> <img src="https://img.shields.io/static/v1?label=&message=n8n&color=6D28D9&style=flat-square" alt="n8n"/></p>
+**La réponse.** Un espace Carrière (CV, offres, candidatures) et un espace Commercial (prospects, campagnes, missions), avec une réception multicanale. Les envois demandent les consentements requis.
+
+> **Résultats.** La CI indique 1 825 tests réussis et vérifie parcours E2E, compilation et migrations. Produit en développement actif.
+
+<sub><b>Technologies</b> &nbsp; Next.js 16 · Prisma · PostgreSQL · Auth.js · Polar · n8n</sub>
 
 *Code privé*
 
-### $\color{#6D28D9}\textsf{BuildingSense}$
+<br/>
 
-**Le chantier réuni au même endroit**
+<a id="buildingsense"></a>
 
-Budgets, équipes, matériel et documents, avec des droits selon trois rôles.
+### BuildingSense
 
-> Application en ligne, rapports exportables en PDF.
+*Chantiers, budgets, équipes et matériel dans une seule application*
 
-<p><img src="https://img.shields.io/static/v1?label=&message=React&color=6D28D9&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=Vite&color=6D28D9&style=flat-square" alt="Vite"/> <img src="https://img.shields.io/static/v1?label=&message=Supabase&color=6D28D9&style=flat-square" alt="Supabase"/> <img src="https://img.shields.io/static/v1?label=&message=Recharts&color=6D28D9&style=flat-square" alt="Recharts"/></p>
+**Le besoin.** Des informations dispersées dans des fichiers et des échanges sont difficiles à consolider.
 
-[**Ouvrir l'application**](https://buildingsense.vercel.app/)
+**La réponse.** Un suivi des chantiers, budgets, présences, équipements et documents, avec des droits selon trois rôles.
 
-### $\color{#6D28D9}\textsf{Pharma Manager}$
+> **Résultats.** Application en ligne avec rapports exportables en PDF.
 
-**Anticiper les ruptures en officine**
+<sub><b>Technologies</b> &nbsp; React · Vite · Supabase · PostgreSQL · Recharts · jsPDF</sub>
 
-Catalogue, stocks et ventes, avec alertes de réassort.
+[Ouvrir l'application](https://buildingsense.vercel.app/) &nbsp;&nbsp;&nbsp; *Code privé*
 
-> Application déployée et API documentée.
+<br/>
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Django%20REST&color=6D28D9&style=flat-square" alt="Django REST"/> <img src="https://img.shields.io/static/v1?label=&message=React&color=6D28D9&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=Docker&color=6D28D9&style=flat-square" alt="Docker"/> <img src="https://img.shields.io/static/v1?label=&message=Nginx&color=6D28D9&style=flat-square" alt="Nginx"/></p>
+<a id="pharma-manager"></a>
 
-[**Voir le code**](https://github.com/MonsterH-H/pharma-manager) &nbsp; [**Application sur connexion**](https://pharma-manager-sigma.vercel.app/)
+### Pharma Manager
 
-### $\color{#6D28D9}\textsf{Pharmaflow}$
+*Anticiper les ruptures de stock en officine*
 
-**L'ordonnance du patient à la pharmacie**
+**Le besoin.** Des mises à jour manuelles retardent le réassort.
 
-Le patient envoie une photo, choisit une pharmacie et suit sa demande.
+**La réponse.** Catalogue, mouvements de stock et ventes par panier avec annulation, alertes de stock bas et export des données.
 
-> Application mobile de **22** écrans avec OTP et recherche géolocalisée.
+> **Résultats.** Application déployée, API documentée et orchestration Docker.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Flutter&color=6D28D9&style=flat-square" alt="Flutter"/> <img src="https://img.shields.io/static/v1?label=&message=Spring%20Boot&color=6D28D9&style=flat-square" alt="Spring Boot"/> <img src="https://img.shields.io/static/v1?label=&message=React&color=6D28D9&style=flat-square" alt="React"/> <img src="https://img.shields.io/static/v1?label=&message=Firebase&color=6D28D9&style=flat-square" alt="Firebase"/> <img src="https://img.shields.io/static/v1?label=&message=Twilio&color=6D28D9&style=flat-square" alt="Twilio"/></p>
+<sub><b>Technologies</b> &nbsp; Django REST Framework · React 19 · PostgreSQL · JWT · Docker Compose · Nginx</sub>
 
-[**Voir l'application mobile**](https://github.com/MonsterH-H/pharmaflow_mobile)
+[Voir le code](https://github.com/MonsterH-H/pharma-manager) &nbsp;&nbsp;&nbsp; [Application, connexion requise](https://pharma-manager-sigma.vercel.app/)
 
-### $\color{#6D28D9}\textsf{Académie AMDRH}$
+<br/>
 
-**Former au handball et certifier**
+<a id="pharmaflow"></a>
 
-Cours, quiz, forum et certificats vérifiables par QR code.
+### Pharmaflow
 
-> **72** routes API, **5** rôles et plus de **40** permissions.
+*Suivre une ordonnance, du téléphone du patient au comptoir*
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=6D28D9&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=Prisma&color=6D28D9&style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=Socket.IO&color=6D28D9&style=flat-square" alt="Socket.IO"/></p>
+**Le besoin.** Le patient doit connaître l'état de sa demande et la pharmacie y répondre sans perdre le fil.
 
-[**Voir le code**](https://github.com/MonsterH-H/amdrh-academy) &nbsp; [**Application**](https://amdrhacademy.vercel.app/)
+**La réponse.** Envoi d'une photo, choix d'une pharmacie, suivi du statut, QR code, abonnements professionnels et notifications.
 
-### $\color{#6D28D9}\textsf{SchoolGest}$
+> **Résultats.** Application mobile de 22 écrans avec inscription par OTP et recherche géolocalisée.
 
-**Un portail scolaire à trois espaces**
+<sub><b>Technologies</b> &nbsp; Spring Boot · PostgreSQL · Flutter · React · Twilio · Firebase Cloud Messaging</sub>
 
-Administration, enseignants et élèves partagent la même information, en arabe et en anglais.
+[Voir l'application mobile](https://github.com/MonsterH-H/pharmaflow_mobile) &nbsp;&nbsp;&nbsp; *Backend et web privés.*
 
-> **117** points d'accès API, exports PDF et CSV.
+<br/>
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Spring%20Boot&color=6D28D9&style=flat-square" alt="Spring Boot"/> <img src="https://img.shields.io/static/v1?label=&message=Angular&color=6D28D9&style=flat-square" alt="Angular"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=6D28D9&style=flat-square" alt="PostgreSQL"/> <img src="https://img.shields.io/static/v1?label=&message=JWT&color=6D28D9&style=flat-square" alt="JWT"/> <img src="https://img.shields.io/static/v1?label=&message=Docker&color=6D28D9&style=flat-square" alt="Docker"/></p>
+<a id="academie-amdrh"></a>
 
-[**Backend**](https://github.com/MonsterH-H/SchoolGest-backend) &nbsp; [**Frontend**](https://github.com/MonsterH-H/SchoolGest-frontend)
+### Académie AMDRH
+
+*Formation au handball avec certificats vérifiables*
+
+**Le besoin.** Sans historique central, il est difficile de savoir quelle compétence a été validée.
+
+**La réponse.** Cours, quiz, parcours, messagerie, forum et certificats PDF vérifiables par QR code.
+
+> **Résultats.** 72 routes API, 30 modèles de données, cinq rôles et plus de 40 permissions.
+
+<sub><b>Technologies</b> &nbsp; Next.js · PostgreSQL · Prisma · NextAuth · Socket.IO</sub>
+
+[Voir le code](https://github.com/MonsterH-H/amdrh-academy) &nbsp;&nbsp;&nbsp; [Application](https://amdrhacademy.vercel.app/)
+
+<br/>
+
+<a id="schoolgest"></a>
+
+### SchoolGest
+
+*Un établissement scolaire, trois espaces, une seule source d'information*
+
+**Le besoin.** Administration, enseignants et élèves travaillent avec des informations éparpillées.
+
+**La réponse.** Inscriptions, emplois du temps, devoirs, présences et évaluations, avec un portail par rôle en arabe et en anglais.
+
+> **Résultats.** 117 points d'accès API, contrat OpenAPI et exports PDF et CSV.
+
+<sub><b>Technologies</b> &nbsp; Spring Boot · JPA · PostgreSQL · Angular 19 · JWT · Docker Compose</sub>
+
+[Backend](https://github.com/MonsterH-H/SchoolGest-backend) &nbsp;&nbsp;&nbsp; [Frontend](https://github.com/MonsterH-H/SchoolGest-frontend)
+
+<br/>
 
 <a id="backend"></a>
+
+## $\color{#0F9D8A}\textsf{Backend et systèmes}$
+
+<a id="alphaengine"></a>
+
+### AlphaEngine
+
+*Aucun ordre ne part sans contrôle du risque*
+
+**Le besoin.** Il faut distinguer sans ambiguïté la démonstration de l'argent réel et bloquer les ordres hors règles.
+
+**La réponse.** Des adaptateurs Binance et Alpaca qui séparent les environnements, et une Risk Gate déterministe avant chaque envoi.
+
+> **Résultats.** 73 routes API, six stratégies, sept méthodes de dimensionnement, 214 tests unitaires et une CI à six jobs. Aucun rendement financier n'est revendiqué.
+
+<sub><b>Technologies</b> &nbsp; Next.js 16 · TypeScript · Prisma · Docker · GitHub Actions</sub>
+
+*Code privé*
+
 <br/>
 
-## $\Large\color{#C2410C}\textsf{Backend et systèmes}$
+<a id="fleetopti-ai"></a>
 
-### $\color{#C2410C}\textsf{AlphaEngine}$
+### FleetOpti AI
 
-**Aucun ordre sans contrôle du risque**
+*Sortir les modèles de maintenance du notebook*
 
-Terminal Binance et Alpaca qui sépare le réel de la démonstration.
+**Le besoin.** Un modèle n'aide à anticiper les pannes que si le logiciel de flotte peut l'appeler.
 
-> **214** tests unitaires et CI à six jobs. Aucun rendement revendiqué.
+**La réponse.** Des modèles de maintenance et d'émissions exportés en ONNX et reliés au suivi des positions, événements et règles métier.
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Next.js&color=C2410C&style=flat-square" alt="Next.js"/> <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=C2410C&style=flat-square" alt="TypeScript"/> <img src="https://img.shields.io/static/v1?label=&message=Prisma&color=C2410C&style=flat-square" alt="Prisma"/> <img src="https://img.shields.io/static/v1?label=&message=Docker&color=C2410C&style=flat-square" alt="Docker"/> <img src="https://img.shields.io/static/v1?label=&message=GitHub%20Actions&color=C2410C&style=flat-square" alt="GitHub Actions"/></p>
+> **Résultats.** Inférence exécutée directement dans le backend Java.
 
-*Code privé*
+<sub><b>Technologies</b> &nbsp; Spring Boot · ONNX Runtime · PostgreSQL · PostGIS · Kafka Streams · WebSocket · Drools</sub>
 
-### $\color{#C2410C}\textsf{FleetOpti AI}$
+[Voir la partie machine learning](https://github.com/MonsterH-H/fleetopti_ml) &nbsp;&nbsp;&nbsp; *Backend privé.*
 
-**Des modèles sortis du notebook**
+<br/>
 
-Maintenance et émissions exportées en ONNX, au sein d'un suivi de flotte.
+<a id="e-vignette-maroc"></a>
 
-> Inférence exécutée directement dans le backend Java ; backend privé.
+### E-Vignette Maroc
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Spring%20Boot&color=C2410C&style=flat-square" alt="Spring Boot"/> <img src="https://img.shields.io/static/v1?label=&message=ONNX%20Runtime&color=C2410C&style=flat-square" alt="ONNX Runtime"/> <img src="https://img.shields.io/static/v1?label=&message=PostGIS&color=C2410C&style=flat-square" alt="PostGIS"/> <img src="https://img.shields.io/static/v1?label=&message=Kafka&color=C2410C&style=flat-square" alt="Kafka"/> <img src="https://img.shields.io/static/v1?label=&message=Drools&color=C2410C&style=flat-square" alt="Drools"/></p>
+*De la demande du citoyen au document à QR code*
 
-[**Partie machine learning**](https://github.com/MonsterH-H/fleetopti_ml)
+**Le besoin.** Citoyens, agents et administration doivent suivre et contrôler les mêmes dossiers.
 
-### $\color{#C2410C}\textsf{E-Vignette Maroc}$
+**La réponse.** Réalisé chez BITS à Casablanca : trois espaces, calcul du tarif, rappels, signalements et journal d'audit.
 
-**De la demande au document à QR code**
+> **Résultats.** API documentée et conteneurisée. Le paiement est simulé.
 
-Réalisé chez BITS à Casablanca : espaces citoyen, agent et administrateur.
-
-> Audit des actions et API documentée. Paiement simulé.
-
-<p><img src="https://img.shields.io/static/v1?label=&message=Spring%20Boot&color=C2410C&style=flat-square" alt="Spring Boot"/> <img src="https://img.shields.io/static/v1?label=&message=Spring%20Security&color=C2410C&style=flat-square" alt="Spring Security"/> <img src="https://img.shields.io/static/v1?label=&message=Angular&color=C2410C&style=flat-square" alt="Angular"/> <img src="https://img.shields.io/static/v1?label=&message=PostgreSQL&color=C2410C&style=flat-square" alt="PostgreSQL"/></p>
+<sub><b>Technologies</b> &nbsp; Spring Boot · Spring Security · JWT · PostgreSQL · Angular · Docker</sub>
 
 *Code privé*
 
-### $\color{#C2410C}\textsf{ServiceDiscovery}$
+<br/>
 
-**Des services sans adresses écrites en dur**
+<a id="servicediscovery"></a>
 
-Démonstration pédagogique avec registre, passerelle et appels par nom.
+### ServiceDiscovery
 
-> **4** modules et **14** endpoints.
+*Des services qui se trouvent sans adresse écrite en dur*
 
-<p><img src="https://img.shields.io/static/v1?label=&message=Spring%20Cloud&color=C2410C&style=flat-square" alt="Spring Cloud"/> <img src="https://img.shields.io/static/v1?label=&message=Eureka&color=C2410C&style=flat-square" alt="Eureka"/> <img src="https://img.shields.io/static/v1?label=&message=OpenFeign&color=C2410C&style=flat-square" alt="OpenFeign"/></p>
+**Le besoin.** Un changement de port ou de machine peut rompre la communication entre services.
 
-[**Voir le code**](https://github.com/MonsterH-H/ServiceDiscovery)
+**La réponse.** Un registre Eureka, une API Gateway et des appels OpenFeign, avec une base par service.
+
+> **Résultats.** Quatre modules Maven et 14 endpoints. Démonstration pédagogique.
+
+<sub><b>Technologies</b> &nbsp; Spring Boot · Spring Cloud · Eureka · OpenFeign</sub>
+
+[Voir le code](https://github.com/MonsterH-H/ServiceDiscovery)
+
+<br/>
+
+---
+
+<div align="center">
+
+**Un projet data, une intégration d'IA ou un produit à mettre en ligne ?**<br/>
+[Écrivez-moi](mailto:handytsoka89@gmail.com)
+
+</div>
