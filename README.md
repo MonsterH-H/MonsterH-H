@@ -1,121 +1,91 @@
 <div align="center">
 
-# Handy Christ TSOKA PEME
+![Handy Christ TSOKA PEME — Data, Machine Learning, IA et développement full stack](https://raw.githubusercontent.com/MonsterH-H/MonsterH-H/main/assets/hero-banner.svg)
 
-**Étudiant ingénieur en Data Science · Casablanca, Maroc**
-
-[Portfolio](https://handytsoka.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/handy-christ-peme-tsoka-797329272) · [E-mail](mailto:handytsoka89@gmail.com)
+[Portfolio](https://handytsoka.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/handy-christ-peme-tsoka-797329272) · [Me contacter](mailto:handytsoka89@gmail.com)
 
 </div>
 
----
+Je conçois des applications qui relient données, modèles et usages concrets : de la préparation des données à l’API, puis à l’interface qui rend les résultats consultables et compréhensibles.
 
-Je développe des applications de bout en bout, du traitement des données à l’API et à l’interface. Je m’intéresse aux systèmes qui rendent une information exploitable et dont les résultats peuvent être reliés à leurs données et à leurs règles de calcul.
+[Smart Startup AquaTech](#smart-startup-aquatech) · [HESYD-ONE](#hesyd-one) · [EDIA](#edia) · [AIDIP](#aidip) · [Postula](#postula) · [Petola](#petola)
 
-## Projets récents
+## Projets sélectionnés
 
-### Smart Startup AquaTech · modélisation pour l’aquaculture
+### Smart Startup AquaTech
 
-Projet académique construit autour de trois problèmes de machine learning : évaluer la qualité de l’eau, estimer le prix du poisson et explorer les profils de bassins. Le dépôt documente le parcours complet, de l’audit des données à l’évaluation des modèles, avec notebooks, scripts, API d’inférence et rapport final.
+Projet académique mené autour d’AquaSentinel, une startup fictive. Le dépôt documente trois problèmes distincts, de l’audit des données à l’évaluation et à l’inférence par API FastAPI.
 
-**Classification — qualité de l’eau.** Un Random Forest classe des relevés à partir de 14 variables physico-chimiques. Sur les 4 300 observations synthétiques du projet, le README rapporte 98,72 % d’accuracy et un F1 macro de 98,73 %.
+**Qualité de l’eau · classification.** Un Random Forest classe les relevés à partir de 14 mesures. Sur 4 300 observations synthétiques, le README rapporte 98,72 % d’accuracy et un F1 macro de 98,73 %.
 
-**Régression — prix du poisson.** La régression linéaire estime le prix à partir des caractéristiques du poisson. Sur 2 281 observations, le dépôt rapporte une MAE de 42,12 TL et un R² de 70,07 %.
+![Comparaison des modèles de classification AquaTech sur des données synthétiques](https://raw.githubusercontent.com/MonsterH-H/SMART_STARTUP_AQUATECH/main/figures/classification/07_comparaison_modeles.png)
 
-**Clustering — profils de bassins.** K-Means regroupe les relevés afin d’explorer des profils de bassins. L’exercice imposait trois groupes; le score de silhouette rapporté pour ce choix est de 0,404.
+**Prix du poisson · régression.** Une régression linéaire estime le prix à partir des caractéristiques du poisson. Sur 2 281 observations, le dépôt rapporte une MAE de 42,12 TL et un R² de 70,07 %.
 
-**Mise en pratique.** Le modèle de classification est exposé par une API FastAPI. Le dépôt inclut aussi des scripts d’inférence, des tests et un rapport qui rassemble les trois études.
+![Comparaison entre prix prédits et prix observés pour la régression AquaTech](https://raw.githubusercontent.com/MonsterH-H/SMART_STARTUP_AQUATECH/main/figures/regression/R3_predictions_vs_reels.png)
 
-**Limite à garder en vue.** Les données de classification sont synthétiques et construites à partir de règles. Les scores élevés montrent que le modèle apprend ces données; ils ne prouvent pas qu’il fonctionnerait avec des mesures réelles. Le clustering à trois groupes répond à la consigne du projet et n’est pas présenté comme le meilleur découpage possible. L’API reste un prototype académique.
+**Bassins · clustering.** K-Means explore des profils de bassins. L’exercice imposait trois groupes; le score de silhouette rapporté pour ce choix est de 0,404.
 
-**Stack.** Python, pandas, scikit-learn, Jupyter, FastAPI, pytest.
+![Visualisation des groupes de bassins AquaTech](https://raw.githubusercontent.com/MonsterH-H/SMART_STARTUP_AQUATECH/main/figures/clustering/C2_clusters.png)
+
+**Limite à garder en vue.** Les données de qualité de l’eau sont synthétiques et générées à partir de règles. Les scores décrivent l’apprentissage sur ce jeu; ils ne prouvent pas une performance sur des mesures de terrain. L’API reste un prototype académique.
 
 [Code source](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH) · [Rapport final](https://github.com/MonsterH-H/SMART_STARTUP_AQUATECH/blob/main/rapport_final/rapport_final_aquatech.pdf)
+### Petola
 
-![Schéma d’architecture du projet AquaTech](https://raw.githubusercontent.com/MonsterH-H/SMART_STARTUP_AQUATECH/main/figures/architecture/A2_architecture_technique.png)
+Prévision de la production journalière d’un puits à partir de sept paramètres, avec explications SHAP pour rendre visibles les facteurs qui influencent l’estimation. Le dépôt est public; l’application de démonstration demande une authentification.
 
-### Postula
+[Code source](https://github.com/MonsterH-H/Petola) · [Application, authentification requise](https://petoladata.streamlit.app)
 
-**Le problème.** Une recherche d’emploi mobilise plusieurs outils pour le profil, les offres, les candidatures, les documents et les relances. Il devient difficile de garder une vue cohérente de son parcours.
+### OncoAI PRO
 
-**La réponse.** Postula réunit ces étapes dans un espace de gestion de carrière : profil et CV, découverte d’offres, aide à la priorisation, préparation des candidatures et suivi. Les actions sensibles restent sous le contrôle de la personne; la préparation d’une candidature ne signifie pas qu’elle a été envoyée.
+Prototype académique de classification du risque à partir de données publiques, avec export du modèle en ONNX. Les classes du jeu sont très séparables : les scores élevés ne constituent donc pas une validation clinique.
 
-**Stack.** Next.js, React, TypeScript, PostgreSQL, Prisma, Auth.js, worker Bun.
-
-**Accès.** Code privé · produit en développement.
+[Code source](https://github.com/MonsterH-H/Cancerdetesction) · [Application, authentification requise](https://cancerdetesction.streamlit.app)
 
 ### HESYD-ONE
 
-**Le problème.** Les documents arrivent par plusieurs canaux et doivent être classés, retrouvés et vérifiés. Une réponse automatisée est difficile à contrôler si elle ne renvoie pas aux pièces utilisées.
+Plateforme documentaire qui reçoit des fichiers depuis plusieurs canaux, les classe et confirme l’archivage par une preuve technique. Les questions posées aux documents renvoient aux sources utilisées; des livrables peuvent être générés à partir du contenu indexé. Le dépôt public documente une application complète en Next.js, TypeScript, PostgreSQL, Prisma, pgvector et Google Document AI.
 
-**La réponse.** HESYD-ONE collecte et organise les documents, confirme l’archivage à partir d’une preuve technique, puis permet de poser des questions avec des réponses reliées aux sources. Les fichiers peuvent aussi être transformés en livrables.
-
-**Stack.** Next.js, TypeScript, PostgreSQL, Prisma, pgvector, Google Document AI.
-
-**Accès.** [Code et documentation](https://github.com/MonsterH-H/HESYD-ONE) · aucune démonstration publique accessible actuellement.
-
-### Valify
-
-**Le problème.** Une réservation non honorée peut immobiliser un créneau sans engagement du client et sans trace claire des conditions acceptées.
-
-**La réponse.** Valify construit un parcours de réservation sans compte client, avec acompte ou empreinte bancaire, règles d’annulation, gestion des disponibilités et suivi des litiges et remboursements.
-
-**Stack.** Next.js, TypeScript, PostgreSQL, Prisma, Polar.
-
-**Accès.** Code privé. Le dépôt signale que la validation de la CI et des intégrations de paiement réelles reste nécessaire avant de présenter le produit comme une mise en production.
-
-### AIDIP
-
-**Le problème.** Les équipes métier veulent interroger un modèle Power BI ou Microsoft Fabric sans écrire elles-mêmes des requêtes DAX. Une réponse générée doit rester ancrée dans les résultats du modèle.
-
-**La réponse.** AIDIP transforme une question en langage courant en requêtes exécutées sur le modèle sémantique, puis construit une analyse à partir des résultats. La plateforme comprend également des graphiques et des exports.
-
-**Stack.** React, Microsoft Fabric, Power BI, DAX, services d’IA configurables.
-
-**Accès.** [Version publique v3](https://github.com/MonsterH-H/aidip-generator). La version plus récente est privée.
+[Code et documentation](https://github.com/MonsterH-H/HESYD-ONE)
 
 ### EDIA
 
-**Le problème.** Les indicateurs commerciaux, prévisions et alertes perdent de leur valeur si l’on ne peut pas retracer leur calcul jusqu’aux données sources.
+Système d’aide à la décision qui transforme des données commerciales en indicateurs calculés, prévisions, détection d’anomalies et scénarios. Le backend Python/FastAPI combine des traitements déterministes et des modèles scikit-learn; les réponses générées restent reliées aux résultats calculés.
 
-**La réponse.** EDIA importe des données de ventes, calcule des indicateurs déterministes, entraîne des modèles de prévision, d’anomalie et de segmentation, puis présente des scénarios et des explications liées aux résultats calculés.
+Code privé.
 
-**Stack.** Python, FastAPI, pandas, scikit-learn.
+### AIDIP
 
-**Accès.** Code privé.
+Interface de BI conversationnelle pour Microsoft Fabric : une question en langage courant devient une requête DAX exécutée sur le modèle, puis une analyse accompagnée de graphiques et d’exports. La version publique v3 est consultable; la version plus récente est privée.
 
-### OmniAd AI
+[Version publique v3](https://github.com/MonsterH-H/aidip-generator)
 
-**Le problème.** Préparer une campagne implique de produire plusieurs formats et de les adapter aux canaux, à la marque et aux langues utilisées.
+### Postula
 
-**La réponse.** OmniAd AI rassemble la création de textes publicitaires, d’images, de vidéos et de voix off, avec des parcours en français, anglais et arabe, y compris l’écriture de droite à gauche.
+Produit de gestion de carrière en développement : profil et CV, découverte d’offres, aide à la priorisation, préparation et suivi des candidatures. Le parcours laisse l’envoi final à la personne; une candidature préparée n’est pas présentée comme déjà envoyée.
 
-**Stack.** Next.js, React, PostgreSQL, Prisma, services de génération IA, ffmpeg.
+Code privé · Next.js, TypeScript, PostgreSQL, Prisma et Auth.js.
 
-**Accès.** Code privé.
+## Autres réalisations
 
-### AlphaEngine
+- **Valify** — réservation avec acompte ou empreinte bancaire, règles d’annulation et suivi des litiges. Le code est privé; les intégrations de paiement réelles restent à valider avant lancement.
+- **OmniAd AI** — création de textes, images, vidéos et voix off en français, anglais et arabe, avec prise en charge de l’écriture RTL. Code privé.
+- **AlphaEngine** — terminal multi-courtiers avec séparation des environnements et contrôles avant l’envoi d’ordres. Code privé; aucun rendement financier n’est revendiqué.
+- **SchoolGest** — portail scolaire avec espaces par rôle, API Spring Boot, interface Angular et PostgreSQL. [Backend](https://github.com/MonsterH-H/SchoolGest-backend) · [Frontend](https://github.com/MonsterH-H/SchoolGest-frontend)
+- **Académie AMDRH** — plateforme de cours, quiz et certificats pour la formation au handball. [Code](https://github.com/MonsterH-H/amdrh-academy) · [Application](https://amdrhacademy.vercel.app/)
+- **Pharma Manager** — catalogue, ventes et alertes de stock. [Code](https://github.com/MonsterH-H/pharma-manager) · [Application, connexion requise](https://pharma-manager-sigma.vercel.app/)
+- **Business Intelligence** — modèle Power BI pour explorer les ventes et les achats. [Dépôt](https://github.com/MonsterH-H/Business-Inteligence)
+- **MVTec Transistor** — étude de détection d’anomalies visuelles sur des images industrielles; projet de recherche académique. [Dépôt](https://github.com/MonsterH-H/mvtec-transistor)
+- **BuildingSense** — application de suivi de chantier, budgets, équipes et ressources; application en ligne, code privé. [Application](https://buildingsense.vercel.app/)
+- **FleetOpti AI** — backend de gestion de flotte intégrant des modèles de maintenance, dont une voie d’inférence ONNX en Java. Code privé.
 
-**Le problème.** Un terminal multi-courtiers doit distinguer les environnements de test et les comptes réels, tout en contrôlant le risque avant l’envoi d’un ordre.
-
-**La réponse.** AlphaEngine relie des courtiers compatibles, sépare les environnements et applique des contrôles déterministes avant l’exécution. Le projet ne revendique aucun rendement financier.
-
-**Stack.** Next.js, TypeScript, Prisma, API de courtiers, Docker.
-
-**Accès.** Code privé.
-
-## Autres projets concrets
-
-- [SchoolGest](https://github.com/MonsterH-H/SchoolGest-backend) — portail scolaire avec des espaces adaptés à l’administration, aux enseignants et aux élèves; API Spring Boot, interface Angular et PostgreSQL. [Interface web](https://github.com/MonsterH-H/SchoolGest-frontend)
-- [Académie AMDRH](https://github.com/MonsterH-H/amdrh-academy) — plateforme de cours, quiz et certificats pour la formation au handball. [Application](https://amdrhacademy.vercel.app/)
-- [Pharma Manager](https://github.com/MonsterH-H/pharma-manager) — gestion de catalogue, ventes et alertes de stock; l’application en ligne demande une connexion.
-- [Business Intelligence](https://github.com/MonsterH-H/Business-Inteligence) — modèle Power BI pour explorer les ventes et les achats.
-- [MVTec Transistor](https://github.com/MonsterH-H/mvtec-transistor) — étude académique de détection d’anomalies dans des images industrielles.
-
-D’autres dépôts publics sont disponibles dans [mes repositories GitHub](https://github.com/MonsterH-H?tab=repositories). Les projets dont le code est privé sont signalés comme tels; aucune démonstration publique n’est sous-entendue.
+Tous mes dépôts publics sont visibles dans [mes repositories GitHub](https://github.com/MonsterH-H?tab=repositories).
 
 ---
 
 [Portfolio](https://handytsoka.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/handy-christ-peme-tsoka-797329272) · [handytsoka89@gmail.com](mailto:handytsoka89@gmail.com)
+
+
 
 
